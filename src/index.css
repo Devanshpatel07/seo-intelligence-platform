@@ -10,3 +10,15 @@ body {
   background: #f5f7fb;
   color: #1f2937;
 }
+
+html {
+  
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  min-height: 100vh;
+}
